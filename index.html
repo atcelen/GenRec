@@ -4,7 +4,51 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GenRec: Knowing Where to Reconstruct and Where to Generate</title>
-  <meta name="description" content="GenRec: 3D-aware generative novel-view synthesis that splits reconstruction from generation. Project page." />
+  <meta name="description" content="GenRec (NeurIPS 2026): generative reconstruction for sparse-view novel view synthesis. Unlike pure generative novel view synthesis, it keeps observed pixels faithful." />
+  <link rel="canonical" href="https://atcelen.github.io/GenRec/" />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Link previews (X, LinkedIn, Slack, ...) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GenRec" />
+  <meta property="og:title" content="GenRec: Knowing Where to Reconstruct and Where to Generate" />
+  <meta property="og:description" content="GenRec (NeurIPS 2026): generative reconstruction for sparse-view novel view synthesis. Unlike pure generative novel view synthesis, it keeps observed pixels faithful." />
+  <meta property="og:url" content="https://atcelen.github.io/GenRec/" />
+  <meta property="og:image" content="https://atcelen.github.io/GenRec/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="GenRec framework: a generative multi-view model paired with an observation-based 3D sparse reconstruction model" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "GenRec: Knowing Where to Reconstruct and Where to Generate",
+    "name": "GenRec: Knowing Where to Reconstruct and Where to Generate",
+    "description": "GenRec (NeurIPS 2026): generative reconstruction for sparse-view novel view synthesis. Unlike pure generative novel view synthesis, it keeps observed pixels faithful.",
+    "abstract": "Generative novel view synthesis from sparse input images is rarely all reconstruction or all generation: pixels visible in some source view have a unique correct value modulated only by view-dependent shading, while pixels in disocclusions or beyond the captured volume admit a distribution of plausible completions. We introduce GenRec, a multi-view flow matching model that builds the reconstruction-generation split directly into its architecture, supervision, and gradient flow. Across RealEstate10K, DL3DV-10K, and Mip-NeRF 360, in both single-view extrapolation and two-view interpolation, GenRec attains the best reconstruction fidelity in observed regions while also surpassing purely generative baselines on perceptual quality in unobserved ones.",
+    "keywords": ["sparse-view novel view synthesis", "generative novel view synthesis", "generative reconstruction", "flow matching", "3D Gaussian Splatting"],
+    "datePublished": "2026-08-18",
+    "url": "https://atcelen.github.io/GenRec/",
+    "image": "https://atcelen.github.io/GenRec/assets/og-image.png",
+    "sameAs": "https://arxiv.org/abs/2608.17832",
+    "identifier": { "@type": "PropertyValue", "propertyID": "arXiv", "value": "2608.17832" },
+    "publication": { "@type": "PublicationEvent", "name": "NeurIPS 2026" },
+    "author": [
+      { "@type": "Person", "name": "Ata Çelen", "url": "https://github.com/atcelen", "affiliation": [{ "@type": "Organization", "name": "ETH Zürich" }] },
+      { "@type": "Person", "name": "Jaewoo Jung", "url": "https://crepejung00.github.io/", "affiliation": [{ "@type": "Organization", "name": "ETH Zürich" }, { "@type": "Organization", "name": "KAIST" }] },
+      { "@type": "Person", "name": "Federico Tombari", "url": "https://federicotombari.github.io/", "affiliation": [{ "@type": "Organization", "name": "Google" }] },
+      { "@type": "Person", "name": "Marc Pollefeys", "url": "https://people.inf.ethz.ch/marc.pollefeys/", "affiliation": [{ "@type": "Organization", "name": "ETH Zürich" }, { "@type": "Organization", "name": "Microsoft" }] },
+      { "@type": "Person", "name": "Sunghwan Hong", "url": "https://sunghwanhong.github.io/", "affiliation": [{ "@type": "Organization", "name": "ETH Zürich" }] },
+      { "@type": "Person", "name": "Michael Niemeyer", "url": "https://m-niemeyer.github.io/", "affiliation": [{ "@type": "Organization", "name": "Google" }] },
+      { "@type": "Person", "name": "Daniel Barath", "url": "https://cvg.ethz.ch/team/Dr-Daniel-Bela-Barath", "affiliation": [{ "@type": "Organization", "name": "ETH Zürich" }, { "@type": "Organization", "name": "Google" }] }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
